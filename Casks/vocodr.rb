@@ -1,6 +1,6 @@
 cask "vocodr" do
-  version "0.1.1"
-  sha256 "da7a7461516f5aa5d0de98489ef148c9547842ceebff94a0a52a02d113f9cc10"
+  version "0.1.2"
+  sha256 "78904b4079b54e6b8f1e0a8934f58266aa2dd28699a0eb278ecd8c457c6c9bae"
 
   url "https://github.com/kagan-sh/vocodr/releases/download/v#{version}/Vocodr_#{version}_arm64.dmg"
   name "Vocodr"
@@ -14,6 +14,8 @@ cask "vocodr" do
 
   depends_on macos: ">= :tahoe"
   depends_on arch: :arm64
+
+  auto_updates true
 
   app "Vocodr.app"
   binary "#{appdir}/Vocodr.app/Contents/Helpers/vocodr"
