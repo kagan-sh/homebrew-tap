@@ -1,11 +1,11 @@
 cask "vocodr" do
-  version "0.1.3"
-  sha256 "32f4dadd2994b1d60148ba1e0e38f0563b023bf13a221d3eb91960a03143892a"
+  version "0.2.0"
+  sha256 "70ccccead4ba537dafb3ffd3ee1ce7492fbf324e4d9ab6723d5616583ebe6522"
 
   url "https://github.com/kagan-sh/vocodr/releases/download/v#{version}/Vocodr_#{version}_arm64.dmg"
   name "Vocodr"
   desc "Voice driver for your agents"
-  homepage "https://vocodr.kagan.sh/"
+  homepage "https://vocodr.app/"
 
   livecheck do
     url :url
