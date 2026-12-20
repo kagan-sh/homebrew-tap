@@ -12,7 +12,7 @@ cask "vocodr" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
   depends_on arch: :arm64
 
   auto_updates true
