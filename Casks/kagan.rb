@@ -1,6 +1,6 @@
 cask "kagan" do
-  version "0.28.0"
-  sha256 "86985ed40f7c6738a244208a075d97322b51b2fb138f59a340e6c7e7ccb3b760"
+  version "0.29.0"
+  sha256 "c1b9b22bc86701e7b4b7fe1ab488bcc4a8a89d5aff60f416813642e64c603537"
 
   url "https://github.com/kagan-sh/kagan/releases/download/v#{version}/kagan_#{version}_universal.dmg"
   name "kagan"
