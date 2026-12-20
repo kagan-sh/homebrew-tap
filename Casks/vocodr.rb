@@ -1,6 +1,6 @@
 cask "vocodr" do
-  version "0.2.0"
-  sha256 "70ccccead4ba537dafb3ffd3ee1ce7492fbf324e4d9ab6723d5616583ebe6522"
+  version "0.2.1"
+  sha256 "6e6c5a4b47525b3a9c963578b66b8f70268e69eb61569e0ce0cc3086baa3a3c7"
 
   url "https://github.com/kagan-sh/vocodr/releases/download/v#{version}/Vocodr_#{version}_arm64.dmg"
   name "Vocodr"
